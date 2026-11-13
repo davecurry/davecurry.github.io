@@ -5,19 +5,19 @@ draft = false
 hidemeta = true
 +++
 
-<p style="font-size: 0.85rem; color: var(--secondary); margin-top: -1.0rem; margin-bottom: 2rem;">Last Updated: October 15, 2026</p>
+<p style="font-size: 0.85rem; color: var(--secondary); margin-top: -1.0rem; margin-bottom: 2rem;">Last Updated: November 13, 2026</p>
 
 <div style="text-align: center; margin: 2rem 0 1.5rem;">
-  <a href="https://www.goodreads.com/book/show/242082631-the-things-we-never-say" class="entry-cover-link hero-cover-link">
-    <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1771952095i/242082631.jpg"
-         alt="The Things We Never Say by Elizabeth Strout"
+  <a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="entry-cover-link hero-cover-link">
+    <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1768406680i/228928465.jpg"
+         alt="A Parade of Horribles by Matt Dinniman"
          style="display: block; margin: 0 auto; max-width: 320px; width: 100%; box-shadow: 0 8px 40px rgba(0,0,0,0.35); border-radius: 4px;">
   </a>
 </div>
 
 <div style="text-align: center; margin-bottom: 2rem;">
-<a href="https://www.goodreads.com/book/show/242082631-the-things-we-never-say" class="project-title hero-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; font-size: 1.25rem; text-decoration: none;"><em>The Things We Never Say</em></a><br>
-<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.95rem;">(2026) Elizabeth Strout</span>
+<a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="project-title hero-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; font-size: 1.25rem; text-decoration: none;"><em>A Parade of Horribles</em> — Dungeon Crawler Carl, #8</a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.95rem;">(2026) Matt Dinniman</span>
 </div>
 
 ***
@@ -25,6 +25,22 @@ hidemeta = true
 ### 2026 Book List
 
 <div style="display: flex; flex-direction: column; gap: 8px;">
+
+<div class="project-row" style="display: flex; align-items: center; gap: 12px;">
+<a href="https://www.goodreads.com/book/show/241835818-the-end-of-everything" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1777613380i/241835818._SY75_.jpg" alt="The End of Everything" style="flex-shrink: 0;"></a>
+<div>
+<a href="https://www.goodreads.com/book/show/241835818-the-end-of-everything" class="project-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; text-decoration: none;"><em>The End of Everything</em></a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.85rem;">(2026) M. John Harrison</span>
+</div>
+</div>
+
+<div class="project-row" style="display: flex; align-items: center; gap: 12px;">
+<a href="https://www.goodreads.com/book/show/242082631-the-things-we-never-say" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1771952095i/242082631._SY75_.jpg" alt="The Things We Never Say" style="flex-shrink: 0;"></a>
+<div>
+<a href="https://www.goodreads.com/book/show/242082631-the-things-we-never-say" class="project-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; text-decoration: none;"><em>The Things We Never Say</em></a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.85rem;">(2026) Elizabeth Strout</span>
+</div>
+</div>
 
 <div class="project-row" style="display: flex; align-items: center; gap: 12px;">
 <a href="https://www.goodreads.com/book/show/236773511-black-bag" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1755053585i/236773511._SY75_.jpg" alt="Black Bag" style="flex-shrink: 0;"></a>

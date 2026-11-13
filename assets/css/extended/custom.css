@@ -524,6 +524,17 @@ body,h1,h2,h3,h4,h5,h6 {
 }
 
 /* Soundtrack's stack: same deck as Screen Time, with square cards. */
+/* Screen Time: three title lines plus the subtitle still fit within the 75px
+   poster, so the row height never changes; a fourth line would grow it and
+   push Soundtrack up. */
+[data-now-key="screen"] .now-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
 /* Song titles vary a lot in length, and the Now block is pinned to the
    sidebar bottom, so a taller Soundtrack row would shove Screen Time up and
    down while cycling. Cap titles at two lines and always reserve two lines'
