@@ -95,6 +95,10 @@ params:
     now:
         label: "Screen Time"
         items:
+            - title: "Wild Horse Nine"
+              meta: "2026"
+              poster: "https://media.themoviedb.org/t/p/w185/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
+              url: "https://www.themoviedb.org/movie/891621-wild-horse-nine"
             - title: "The Lowdown"
               meta: "Season Two"
               poster: "https://media.themoviedb.org/t/p/w185/jgfHT7oLJtBDlRABiTTEp2AEret.jpg"
@@ -107,10 +111,6 @@ params:
               meta: "2026"
               poster: "https://media.themoviedb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
               url: "https://www.themoviedb.org/movie/1765072-you-can-see-everything"
-            - title: "SCTV: The Greatest Show You've Never Heard Of"
-              meta: "2026"
-              poster: "https://media.themoviedb.org/t/p/w185/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg"
-              url: "https://www.themoviedb.org/movie/1756307-sctv-the-greatest-show-you-ve-never-heard-of"
             - title: "Girls"
               meta: "Season One"
               poster: "https://media.themoviedb.org/t/p/w185/f9E5kiEzjz6pmNYOoxUnPzionfb.jpg"

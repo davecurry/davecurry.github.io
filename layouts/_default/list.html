@@ -83,7 +83,12 @@
   </header>
   {{- if (ne (.Param "hideSummary") true) }}
   <div class="entry-content">
-    <p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
+    {{- /* Plain text, but keep italics: swap <em> for placeholders, strip all
+           other markup, then restore them. Entities stay escaped (no
+           htmlUnescape), so the result is safe to emit as HTML. */}}
+    {{- $summary := .Summary | replaceRE `<em>` "⟦em⟧" | replaceRE `</em>` "⟦/em⟧" | plainify }}
+    {{- $summary = $summary | replaceRE "⟦em⟧" "<em>" | replaceRE "⟦/em⟧" "</em>" }}
+    <p>{{ $summary | safeHTML }}{{ if .Truncated }}...{{ end }}</p>
   </div>
   {{- end }}
   {{- if not (.Param "hideMeta") }}
