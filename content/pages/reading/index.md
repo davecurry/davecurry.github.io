@@ -5,19 +5,19 @@ draft = false
 hidemeta = true
 +++
 
-<p style="font-size: 0.85rem; color: var(--secondary); margin-top: -1.0rem; margin-bottom: 2rem;">Last Updated: November 13, 2026</p>
+<p style="font-size: 0.85rem; color: var(--secondary); margin-top: -1.0rem; margin-bottom: 2rem;">Last Updated: December 24, 2026</p>
 
 <div style="text-align: center; margin: 2rem 0 1.5rem;">
-  <a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="entry-cover-link hero-cover-link">
-    <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1768406680i/228928465.jpg"
-         alt="A Parade of Horribles by Matt Dinniman"
+  <a href="https://www.goodreads.com/book/show/241683548-exit-party" class="entry-cover-link hero-cover-link">
+    <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1767644639i/241683548.jpg"
+         alt="Exit Party by Emily St. John Mandel"
          style="display: block; margin: 0 auto; max-width: 320px; width: 100%; box-shadow: 0 8px 40px rgba(0,0,0,0.35); border-radius: 4px;">
   </a>
 </div>
 
 <div style="text-align: center; margin-bottom: 2rem;">
-<a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="project-title hero-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; font-size: 1.25rem; text-decoration: none;"><em>A Parade of Horribles</em> — Dungeon Crawler Carl, #8</a><br>
-<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.95rem;">(2026) Matt Dinniman</span>
+<a href="https://www.goodreads.com/book/show/241683548-exit-party" class="project-title hero-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; font-size: 1.25rem; text-decoration: none;"><em>Exit Party</em></a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.95rem;">(2026) Emily St. John Mandel</span>
 </div>
 
 ***
@@ -25,6 +25,22 @@ hidemeta = true
 ### 2026 Book List
 
 <div style="display: flex; flex-direction: column; gap: 8px;">
+
+<div class="project-row" style="display: flex; align-items: center; gap: 12px;">
+<a href="https://www.goodreads.com/book/show/231127175-lost-lambs" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1749784923i/231127175._SY75_.jpg" alt="Lost Lambs" style="flex-shrink: 0;"></a>
+<div>
+<a href="https://www.goodreads.com/book/show/231127175-lost-lambs" class="project-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; text-decoration: none;"><em>Lost Lambs</em></a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.85rem;">(2026) Madeline Cash</span>
+</div>
+</div>
+
+<div class="project-row" style="display: flex; align-items: center; gap: 12px;">
+<a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1768406680i/228928465._SY75_.jpg" alt="A Parade of Horribles" style="flex-shrink: 0;"></a>
+<div>
+<a href="https://www.goodreads.com/book/show/228928465-a-parade-of-horribles" class="project-title" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-style: italic; text-decoration: none;"><em>A Parade of Horribles</em> — Dungeon Crawler Carl, #8</a><br>
+<span style="font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif; color: var(--secondary); font-size: 0.85rem;">(2026) Matt Dinniman</span>
+</div>
+</div>
 
 <div class="project-row" style="display: flex; align-items: center; gap: 12px;">
 <a href="https://www.goodreads.com/book/show/241835818-the-end-of-everything" class="entry-cover-link"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1777613380i/241835818._SY75_.jpg" alt="The End of Everything" style="flex-shrink: 0;"></a>

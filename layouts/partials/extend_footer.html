@@ -267,6 +267,10 @@
     if (!shown) block.hidden = true;
   }
 
+  function spotifyUrl(name, artist) {
+    return 'https://open.spotify.com/search/' + encodeURIComponent(name + ' ' + artist);
+  }
+
   function parseTrack(track) {
     var image = (track.image || []).reduce(function (best, img) {
       return img['#text'] && img.size === 'extralarge' ? img['#text'] : (best || img['#text']);
@@ -278,7 +282,7 @@
       artist: artist,
       // Last.fm has no Spotify IDs, and an exact track link would need a
       // Spotify API secret; a search for "track artist" lands on it reliably.
-      url: 'https://open.spotify.com/search/' + encodeURIComponent(track.name + ' ' + artist),
+      url: spotifyUrl(track.name, artist),
       image: image
     };
   }
@@ -312,6 +316,14 @@
       })
       .catch(giveUp)
       .then(function () { clearTimeout(timer); });
+  }
+
+  // Fixed songs from config.yml: draw them and skip Last.fm entirely.
+  if (block.dataset.tracks) {
+    render(JSON.parse(block.dataset.tracks).slice(0, SHOW).map(function (t) {
+      return { name: t.name, artist: t.artist, image: t.image || '', url: spotifyUrl(t.name, t.artist) };
+    }));
+    return;
   }
 
   try { render(JSON.parse(sessionStorage.getItem(CACHE_KEY))); } catch (e) {}
