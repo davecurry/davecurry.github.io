@@ -82,37 +82,20 @@ params:
         - name: "LinkedIn"
           url: "http://linkedin.com/in/davecurry"
 
-    # Sidebar "Soundtrack", read live from Last.fm in the browser. The API key
-    # is a public, read-only key (it's meant to ship in client code); the block
-    # stays hidden until one is set. Create one at last.fm/api/account/create.
-    lastfm:
-        user: "davecurry"
-        apiKey: "dd4155bfe31c62a7eacf80c27c927a41"
-        # Fixed songs, shown instead of calling Last.fm, whose API now needs a
-        # Pro subscription for recent tracks. Remove `tracks` to go live again.
-        tracks:
-            - name: "Desert Raven"
-              artist: "Jonathan Wilson"
-              image: "https://lastfm-img.freetls.fastly.net/i/u/300x300/f324d07d0429bb1a614832f36262de3c.jpg"
-            - name: "Loving You"
-              artist: "Jonathan Wilson"
-              image: "https://lastfm-img.freetls.fastly.net/i/u/300x300/144017c7642cf1921355bb61acf70927.jpg"
-            - name: "I Am The Changer"
-              artist: "Cotton Jones"
-              image: "https://lastfm-img.freetls.fastly.net/i/u/300x300/da76831966224e128b291a0293e7aa6b.jpg"
-            - name: "B'nD"
-              artist: "Connan Mockasin"
-              image: "https://lastfm-img.freetls.fastly.net/i/u/300x300/bdbb5a7d368c702f075ee6681d015e55.jpg"
-            - name: "Sunday Morning"
-              artist: "Amanaz"
-              image: "https://lastfm-img.freetls.fastly.net/i/u/300x300/889683c3102a5ab689b3a4112d3347bb.jpg"
-
     # Sidebar "Now" block — hand-edited, shown in layouts/partials/header.html.
     # A single poster stack: the first item is on top, and clicking the stack
     # cycles through the rest. Keep what you're still watching at the top.
     now:
         label: "Screen Time"
         items:
+            - title: "The History of Concrete"
+              meta: "2026"
+              poster: "https://media.themoviedb.org/t/p/w185/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg"
+              url: "https://www.themoviedb.org/movie/1596296-the-history-of-concrete"
+            - title: "The Debut"
+              meta: "2026"
+              poster: "https://media.themoviedb.org/t/p/w185/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+              url: "https://www.themoviedb.org/movie/1391239-the-debut"
             - title: "The Lord of the Rings: The Rings of Power"
               meta: "Season Three"
               poster: "https://media.themoviedb.org/t/p/w185/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg"
@@ -125,11 +108,3 @@ params:
               meta: "Season Two"
               poster: "https://media.themoviedb.org/t/p/w185/24D1YZXTEH2qzEnSy2OJqAZ4Rzn.jpg"
               url: "https://www.themoviedb.org/tv/42282-girls/season/2"
-            - title: "Spider-Man: Brand New Day"
-              meta: "2026"
-              poster: "https://media.themoviedb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-              url: "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day"
-            - title: "Coyote vs. Acme"
-              meta: "2026"
-              poster: "https://media.themoviedb.org/t/p/w185/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
-              url: "https://www.themoviedb.org/movie/1204680-coyote-vs-acme"

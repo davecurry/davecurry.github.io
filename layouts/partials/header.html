@@ -48,21 +48,36 @@
 
     {{- with site.Params.now }}
     <div class="sidebar-now">
-        {{- with site.Params.lastfm }}{{ if .apiKey }}
-        {{- /* Recent tracks from Last.fm, built into a square-card stack by
-               extend_footer.html. Ships with a same-size skeleton so the
-               songs fill in place; the section hides if the request fails. */}}
-        <div class="now-section now-music is-loading" data-now-section data-now-key="music" data-lastfm-user="{{ .user }}" data-lastfm-key="{{ .apiKey }}"{{ with .tracks }} data-tracks="{{ jsonify . }}"{{ end }} aria-busy="true">
+        {{- /* Latest songs from ListenBrainz, saved by scripts/update-soundtrack.mjs
+               before each deploy. Same stack as Screen Time, square cards. */}}
+        {{- with resources.Get "soundtrack.json" }}
+        {{- .Publish }}
+        {{- $songs := . | transform.Unmarshal }}
+        <div class="now-section now-music" data-now-section data-now-key="music">
             <div class="now-label">Soundtrack</div>
-            <div class="now-row" data-music-row>
-                <div class="now-skel-stack" aria-hidden="true"><span></span><span></span></div>
-                <div class="now-metas" aria-hidden="true">
-                    <div class="now-skel-line"></div>
-                    <div class="now-skel-line now-skel-line-short"></div>
+            <div class="now-row">
+                <button type="button" class="now-stack now-stack-square" data-now-stack aria-label="Show next ({{ len $songs }} songs)">
+                    {{- range $i, $song := $songs }}
+                    {{- $pos := cond (lt $i 3) (string $i) "back" }}
+                    {{- if .image }}
+                    <img class="now-poster" src="{{ .image }}" alt="" data-now-poster data-pos="{{ $pos }}">
+                    {{- else }}
+                    <span class="now-poster now-art-blank" data-now-poster data-pos="{{ $pos }}"></span>
+                    {{- end }}
+                    {{- end }}
+                </button>
+                <div class="now-metas">
+                    {{- range $i, $song := $songs }}
+                    <div class="now-meta" data-now-item="{{ $i }}"{{ if $i }} hidden{{ end }}>
+                        {{- /* title attrs: long names are clipped to two lines. */}}
+                        <div class="now-title"><a href="{{ .url }}" class="now-title-link" title="{{ .name }}">{{ .name }}</a></div>
+                        <div class="now-sub" title="{{ .artist }}">{{ .artist }}</div>
+                    </div>
+                    {{- end }}
                 </div>
             </div>
         </div>
-        {{- end }}{{ end }}
+        {{- end }}
         {{- $count := len .items }}
         <div class="now-section" data-now-section data-now-key="screen">
             <div class="now-label">{{ .label }}</div>
