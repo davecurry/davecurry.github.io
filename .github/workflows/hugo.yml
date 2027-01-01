@@ -6,10 +6,11 @@ on:
   push:
     branches: ["main"]
 
-  # Daily check for new Soundtrack songs (11:23 UTC, about 6:23am Eastern);
-  # only deploys when they've changed
+  # Twice-daily check for new Soundtrack songs; only deploys when they've changed.
+  # Times are UTC: 6:23am and 6:40pm Eastern (an hour later in summer)
   schedule:
     - cron: "23 11 * * *"
+    - cron: "40 23 * * *"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
